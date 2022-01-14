@@ -1,3 +1,7 @@
 A place to put all my course's journal entries.
 
 Main purpose : keep track of steps and processes to journal completions
+
+## Submissions:
+### Journals
+1. [Account and Docker Setup](https://github.com/bcb420-2022/Kevin_Li/wiki/1.-Account-and-Docker-setup)
