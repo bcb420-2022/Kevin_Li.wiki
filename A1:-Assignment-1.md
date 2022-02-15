@@ -40,6 +40,12 @@ I've decided that TMM was a suitable method, since I want to calculate the norma
 
 When replotting the box and density plot, there is a slight significant observation where the normalized data set's median across all samples are much more aligned with the median of each sample. However the density plot did not exhibit a significant change that is observable.
 
+### Activity 4: Ensure notebook is compilable on base docker image
+I've modified the command on Quercus' assignment 1's page to work on windows to make sure that it can be knitted on the base docker image
+
+`docker run --rm -it -v ${PWD}:/home/rstudio/projects --user rstudio risserlin/bcb420-base-image:winter2022 /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/assignment1.Rmd',output_file='/home/rstudio/projects/assignment1.html')"`
+
+And successfully knitted to html.
 
 ## Conclusion and Outlook
 * The process of data selection and normalizing was smooth, might be due to the supplementary file that I've been given.
