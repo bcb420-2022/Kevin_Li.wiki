@@ -18,32 +18,32 @@ Understand the workflow of enrichment analysis and familiarization of the tool g
 
 
 ## Conclusion and Outlook
-1. What is the top term returned in each data source?
+1. **What is the top term returned in each data source?**
 
     "Immune system" related processes are returned as the top terms in both GO:BP and Reactome; even for WikiPathways, querying the top WP id (WP3945) would reveal that the pathway is related to "innate immune response pathway".
 
-2. How many genes are in each of the above gene sets returned?
+2. **How many genes are in each of the above gene sets returned?**
 
     GO:BP: 2748 terms(T)
     REAC: 2041 terms(T)
     WP: 63 terms(T)
 
-3. How many genes from our query are found in the above gene sets?
+3. **How many genes from our query are found in the above gene sets?**
 
     GO:BP: 287 terms returned that are also in our query input (T&Q)
     REAC: 218 terms returned that are also in our query input (T&Q)
     WP: 27 terms returned that are also in our query input (T&Q)
 
-4. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
+4. **Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?**
 
     Yes for the gene sets returned for GO:BP and Reactome.
 
-5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?
+5. **Which of the 4 ovarian cancer expression subtypes do you think this list represents?**
 
     Based on the top results of each of the data set, it would most likely represent the Type II carcinoma subtype (High-Grade Serous Carcinoma
 ). The refined top results are often related to antigens, immune receptors modification, modification to immune pathways and lymphoid tissues; High-Grade Serous Carcinoma can also be classified into 4 subtypes of gene expression(Koshiyama et al. 2017), 2 of which are (mesenchymal and immunoreactive) closely related to our refined top results.
 
-6. The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
+6. **The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?**
 
     Not for the refined results(Term size 5-200). However there are many associations with the gene when reverting to the original results, 23 results were found to be associated with the gene TFEC. They are under the terms: 
 
