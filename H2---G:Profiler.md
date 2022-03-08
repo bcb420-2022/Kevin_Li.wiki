@@ -16,6 +16,24 @@ Understand the workflow of enrichment analysis and familiarization of the tool g
 * Deselect/clear all under "Data sources", select only "Reactome", "WikiPathways" and "GO biological process".
 * Run query and inspect the results
 
+### Activity 2: Research regarding ovarian cancer subtypes
+* Google query: "ovarian cancer expression subtypes"
+* Read the first article "Subtypes of Ovarian Cancer and Ovarian Cancer Screening"
+
+### Activity 3: Obtaining results for pathways related to TFEC
+* Tick all pathways related to TFEC in "Detailed Results"
+* Tick "Show only selected" in "Detailed Results"
+* Get all names using jQuery:
+```
+let y = $$("span[ref=eCellValue].ag-cell-value").filter(function(x){
+    return /^[a-zA-Z ]*$/.test(x.innerHTML)
+})
+var x = "";
+for(var i = 0; i < y.length; i++){
+    x += y[i].innerHTML;
+    x += ", "
+}
+```
 
 ## Conclusion and Outlook
 1. **What is the top term returned in each data source?**
