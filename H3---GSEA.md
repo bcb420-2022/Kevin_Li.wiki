@@ -47,11 +47,11 @@ To understand tools for enrichment analysis (GSEA)
 
     3. **What is the top gene associated with this geneset.**
 
-        Genes with the highest running ES in each section was chosen:
+        Genes with the highest rank metric score in each section was chosen:
 
-        **Top mesenchymal(Pos)**: [Running ES: 0.0236, COL16A1](https://useast.ensembl.org/Homo_sapiens/Gene/Summary?db=core;g=ENSG00000084636;r=1:31652263-31704319)
+        **Top mesenchymal(Pos)**: [Rank Metric Score: 32.000, COL16A1](https://useast.ensembl.org/Homo_sapiens/Gene/Summary?db=core;g=ENSG00000084636;r=1:31652263-31704319)
 
-        **Top immuno(Neg)**: [Running ES: 0.0007, CXCL10](https://useast.ensembl.org/Homo_sapiens/Gene/Summary?db=core;g=ENSG00000169245;r=4:76021118-76023497;t=ENST00000306602)
+        **Top immuno(Neg)**: [Rank Metric Score: 7.214, SERINC5](https://useast.ensembl.org/Homo_sapiens/Gene/Summary?db=core;g=ENSG00000164300;r=5:80111651-80256048)
 
 ## References
 Subramanian, A., Tamayo, P., Mootha, V. K., Mukherjee, S., Ebert, B. L., Gillette, M. A., Paulovich, A., Pomeroy, S. L., Golub, T. R., Lander, E. S., &amp; Mesirov, J. P. (2005). Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles. Proceedings of the National Academy of Sciences, 102(43), 15545–15550. https://doi.org/10.1073/pnas.0506580102 
