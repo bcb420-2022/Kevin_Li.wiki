@@ -7,7 +7,7 @@ To understand tools for enrichment analysis (GSEA)
 
 **Estimated Time**: 4h
 
-**Actual Time**: 
+**Actual Time**: 2h
 
 ## Progress
 ### Activity 1: Program installation and data preparations
