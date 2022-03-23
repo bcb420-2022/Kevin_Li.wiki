@@ -54,3 +54,8 @@ To understand tools for enrichment analysis (GSEA)
         **Top immuno(Neg)**: [Running ES: 0.0007, CXCL10](https://useast.ensembl.org/Homo_sapiens/Gene/Summary?db=core;g=ENSG00000169245;r=4:76021118-76023497;t=ENST00000306602)
 
 ## References
+Subramanian, A., Tamayo, P., Mootha, V. K., Mukherjee, S., Ebert, B. L., Gillette, M. A., Paulovich, A., Pomeroy, S. L., Golub, T. R., Lander, E. S., &amp; Mesirov, J. P. (2005). Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles. Proceedings of the National Academy of Sciences, 102(43), 15545–15550. https://doi.org/10.1073/pnas.0506580102 
+
+Mootha, V., Lindgren, C., Eriksson, KF. et al. PGC-1α-responsive genes involved in oxidative phosphorylation are coordinately downregulated in human diabetes. Nat Genet 34, 267–273 (2003). https://doi.org/10.1038/ng1180
+
+https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html?xtools_gsea_GseaPreranked
