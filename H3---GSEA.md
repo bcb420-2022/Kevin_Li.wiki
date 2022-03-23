@@ -1,5 +1,5 @@
 ## Objective
-To understand tools presented for genome annotation and its sources. (OpenAnnotate)
+To understand tools for enrichment analysis (GSEA)
 
 **Started**: 22nd Mar, 2022
 
@@ -10,11 +10,45 @@ To understand tools presented for genome annotation and its sources. (OpenAnnota
 **Actual Time**: 
 
 ## Progress
-### Activity 1: Program installation and familiarization
+### Activity 1: Program installation and data preparations
 * Downloaded the java program for windows
 * Downloaded the "mesenchymal vs immuno" file 
-* Downloaded baderlab's geneset collection
-  * [March 01, 2022 GO:BP; no iea/pathways](http://download.baderlab.org/EM_Genesets/March_01_2022/Human/symbol/GO/Human_GO_bp_no_GO_iea_symbol.gmt)
+* Downloaded baderlab's March 01, 2022 geneset, no pathways and no iea as requested
+  * [March 01, 2022: Human_GO_bp_no_GO_iea_symbol.gmt](http://download.baderlab.org/EM_Genesets/March_01_2022/Human/symbol/GO/Human_GO_bp_no_GO_iea_symbol.gmt)
+
+### Activity 2: Settings for running GSEA
+* Start program -> Load data -> Load .rnk file and .gmt file
+* Under "Tools" -> "Run GSEAPreranked" -> Set gene sets database to specified .gmt -> Set Ranked List to specified .rnk -> Set "Collapse" to "No_Collapse"
+* Under "Basic fields" -> Set "Max size" to 200 -> Set "Min size" to 15 -> Run
+
 ## Conclusion and Outlook
+1. **Explain the reasons for using each of the above parameters.**
+
+    Setting max size from 500 to 200 allows for faster computation as well as narrowing down the pathways of interest without the inclusion of overgeneralizing pathways; gene size larger than 200 will be excluded when running the analysis. The minimum size of 15 allows the pruning of pathways that are most likely to be less contributive or relevant to the results.
+
+2. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
+
+    **Top mesenchymal(Pos)**: EXTRACELLULAR STRUCTURE ORGANIZATION%GOBP%GO:0043062
+    
+    **Top immuno(Neg)**: DEFENSE RESPONSE TO VIRUS%GOBP%GO:0051607
+
+    1. **What is its pvalue, ES, NES and FDR associated with it.**
+
+        | Subtype | p-val | ES | NES | FDR |
+        | -- | -- | -- | -- | -- |
+        | Mesenchymal | 0.000 | 0.83 | 2.49 | 0.000 |
+        | Immuno      | 0.000 | -0.70 | -2.63 | 0.000 |
+
+    2. **How many genes in its leading edge?**
+
+        **Top mesenchymal(Pos)**: tags=47%, list=5%, signal=49%; detailed result shows 77 genes associated with the leading edge
+
+        **Top immuno(Neg)**: tags=41%, list=11%, signal=46%; detailed result shows 58 genes associated with the leading edge
+
+    3. **What is the top gene associated with this geneset.**
+
+        **Top mesenchymal(Pos)**: [COL16A1](https://useast.ensembl.org/Homo_sapiens/Gene/Summary?db=core;g=ENSG00000084636;r=1:31652263-31704319)
+
+        **Top immuno(Neg)**: tags=41%, list=11%, signal=46%; detailed result shows 58 genes associated with the leading edge
 
 ## References
