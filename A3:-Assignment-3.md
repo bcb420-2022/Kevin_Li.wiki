@@ -3,11 +3,11 @@ To understand and complete assignment on Data set Pathway and Network Analysis.
 
 **Started**: 5th Apr, 2022
 
-**Completed**:
+**Completed**: 5th Apr, 2022
 
 **Estimated Time**: 12hr
 
-**Actual Time**:
+**Actual Time**: 12hr
 
 ## Progress
 ### Activity 1: Using GSEA
@@ -30,6 +30,11 @@ To understand and complete assignment on Data set Pathway and Network Analysis.
    3. Click "Scan a folder for enrichment data" -> Locate GSEA results folder -> Program should recognize each files within for enrichment map creation
    4. Change "FDR q-value cutoff" to "0.01" -> Check "Filter genes by expressions" -> Build
 
+4. Heatmap (Dark matter)
+   To better understand which set of genes needed to be explored for heatmap construction:
+   1. Construct Venn-diagram -> Use R's set operations to obtain set of genes of interest
+   2. Referring to previous examples of heatmap construction and previous assignment's obtained expression values -> Construct heatmaps
+
 
 ## Conclusion and Outlook
-
+This furthered my understanding for Enrichment analysis as well as the visualization creation especially the working pipeline of Cytoscape.
